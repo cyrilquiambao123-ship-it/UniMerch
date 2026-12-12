@@ -24,6 +24,7 @@ async function bootstrap() {
     .setTitle('UniMerch API')
     .setVersion('1.0')
     .addBearerAuth()
+    .addSecurityRequirements('bearer')
     .build();
   SwaggerModule.setup(
     'api/docs',
